@@ -1,0 +1,71 @@
+.cards {
+    display: flex;
+    flex-direction: column;
+    margin-left: 8%;
+    margin-right: 8%;
+}
+
+.fileira {
+    display: flex;
+}
+
+.card {
+    margin: 4vh;
+    margin-bottom: 10vh;
+    padding: 12px;
+    background-color: #F5F5F5;
+    border-radius: 6%;
+    box-shadow: 10px 10px 10px #00000041;
+    width: 600px;
+    height: 800px;
+    max-height: 320px;
+}
+
+.comidas {
+    max-width: 120px;
+    width: 150px;
+    height: 150px;
+    max-height: 120px;
+    border-radius: 50%;
+    background-color: #df9205af;
+}
+
+.comida {
+    display: flex;
+    justify-content: center;
+    position: relative;
+    margin-top: -76px;
+}
+.icone-carrinho { 
+    max-width: 32px;
+}
+
+.opcoes {
+    color: #C9A24D;
+}
+
+.adicionar {
+    display: flex;
+    flex-direction: row;
+    padding: 1vh;
+    margin: 1vh;
+
+}
+
+.desc {
+    height: 150px;
+    max-height: 150px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20vh;
+    margin: 4vh;
+    margin-bottom: 10vh;
+
+    > a {
+        background-color: red;
+        box-shadow: 10px 10px 10px #140700b2;
+    }
+}
